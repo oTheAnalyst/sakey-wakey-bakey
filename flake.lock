@@ -41,11 +41,11 @@
         "wrappers": "wrappers"
       },
       "locked": {
-        "lastModified": 1795236916,
-        "narHash": "sha256-uyktlmByxFbVwrbfEqAEljx/FZEPpEdBBJV7EKeWBiw=",
+        "lastModified": 1795486044,
+        "narHash": "sha256-SJ1Z/2StAu5oSQBQLpJlENbQiapV0HQRkPE+n+AhPd4=",
         "owner": "oTheAnalyst",
         "repo": "bakey-wakey",
-        "rev": "023672c1ae53a04b97e9dba57800de8bf0bf574f",
+        "rev": "31436ade62bd8d4efd341b4c4724d549021118f0",
         "type": "github"
       },
       "original": {

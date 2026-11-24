@@ -100,7 +100,7 @@
                     format_right  "#[bg=#181926,fg=#89b4fa]#[bg=#89b4fa,fg=#1e2030,bold] #[bg=#363a4f,fg=#89b4fa,bold] {session} #[bg=#181926,fg=#363a4f,bold]"
                     format_space  ""
                     format_hide_on_overlength "true"
-                    format_precedence "crl"
+                    format_precedence "lrc"
 
                     border_enabled  "false"
                     border_char     "─"
