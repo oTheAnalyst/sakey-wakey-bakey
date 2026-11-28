@@ -41,9 +41,9 @@
     settings = {
       background = {
         #path = screenshot
-        path = "/home/pretender/Pictures/atari.png";
+        path = "${./wallpapers/shellcrew.jpg}";
         #color = $background
-        blur_passes = "1";
+        blur_passes = "0.7";
         contrast = "1";
         brightness = "0.5";
         vibrancy = "0.2";
@@ -102,7 +102,7 @@
 
       # Desktop Environment
       image = {
-        path = "/home/pretender/Pictures/sony.svg";
+        path = "${./wallpapers/tree.webp}";
         size = "75";
         border_size = "2";
         border_color = "$foreground";
