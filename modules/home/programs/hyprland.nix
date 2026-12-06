@@ -693,18 +693,18 @@
                           workspace = "1",
                           layout = "master",
                   })
-            --      hl.window_rule({
-            --        name = "hide-steam-windows",
-            --        match = {
-            --            title = "^Steam Settings$",
-            --          class = "^steam$",
-            --        },
-            --        border_color = "rgb(fede22)",
-            --        border_size = 3,
-            --
-            --        float = true,
-            --        no_screen_share = true,
-            --      })
+                  hl.window_rule({
+                    name = "hide-steam-windows",
+                    match = {
+                        title = "^Steam Settings$",
+                      class = "^steam$",
+                    },
+                    border_color = "rgb(fede22)",
+                    border_size = 3,
+            
+                    float = true,
+                    no_screen_share = true,
+                  })
       hl.bind("SUPER + PERIOD", function()
         local win = hl.get_active_window()
         if not win then return end
