@@ -94,6 +94,7 @@
     ############
     # utility
     ############
+    tigervnc # VNC viewer
     gh # github cli
     wl-clipboard # copy paste utility
     cups # Printing system
