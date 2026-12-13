@@ -17,6 +17,7 @@
     nix-tree # app for trouble shooting dependency issue
     nix-init # Generate Nix packages from URLs
     devenv # declaritve deployment
+    tack # proper nix pins
 
     ############
     # dependency for NH
@@ -82,7 +83,7 @@
     ## neovim deps
     ############
     (import ./wifi-menu.nix { inherit pkgs; }) # Custom WiFi network menu
-    inputs.bakey-wakey.packages.${pkgs.stdenv.hostPlatform.system}.nvf_raf
+    inputs.analytics-developer-toolkit.packages.${pkgs.stdenv.hostPlatform.system}.nvf_raf
 
     ############
     ## lsp clients

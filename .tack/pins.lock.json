@@ -1,0 +1,98 @@
+{
+  "$declared": {
+    "analytics-developer-toolkit": "github:oTheAnalyst/analytics-developer-toolkit",
+    "fuzzy-search-yazi": "github:onelocked/fuzzy-search.yazi",
+    "home-manager": "github:nix-community/home-manager/master",
+    "hyprland": "github:hyprwm/Hyprland",
+    "nix-flatpak": "github:gmodena/nix-flatpak/?ref=latest",
+    "nixos-stable": "github:nixos/nixpkgs/nixos-25.11",
+    "nixos-unstable": "github:nixos/nixpkgs/nixos-unstable",
+    "nixpkgs": "github:nixos/nixpkgs/nixpkgs-unstable",
+    "rofi": "github:oTheAnalyst/rofi_templates"
+  },
+  "analytics-developer-toolkit": {
+    "type": "github",
+    "owner": "oTheAnalyst",
+    "repo": "analytics-developer-toolkit",
+    "rev": "3fbfe46a5e8851f08f62450c79c3069838b072f8",
+    "narHash": "sha256-e2hnWWVigPCoxv8D47as8+pjOEnAXhNn5q3lfH/SbQs=",
+    "lastModified": 1797138023,
+    "public": true
+  },
+  "fuzzy-search-yazi": {
+    "type": "github",
+    "owner": "onelocked",
+    "repo": "fuzzy-search.yazi",
+    "rev": "7be2437b45be1da9b3be0ed2f244709c9b9be242",
+    "narHash": "sha256-vW6o5vbYXr++cFAcyvl7E2tYHQMV5lGK2rEOG5iiRPg=",
+    "lastModified": 1779745726,
+    "public": true
+  },
+  "home-manager": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "home-manager",
+    "rev": "e07373d2912055ee814b53067971ab098ac153d6",
+    "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
+    "lastModified": 1797138132,
+    "public": true
+  },
+  "hyprland": {
+    "type": "github",
+    "owner": "hyprwm",
+    "repo": "Hyprland",
+    "rev": "250940bc9dee84270f53a61281c26f0b3148ab39",
+    "narHash": "sha256-Y65RY0d5U+Vl/J5w/rBIPsqzv3yAkh/owesVZKcUubw=",
+    "lastModified": 1797096029,
+    "public": true
+  },
+  "nix-flatpak": {
+    "type": "github",
+    "owner": "gmodena",
+    "repo": "nix-flatpak",
+    "rev": "f1f045fc8b35ff59f88982c1752d3f3a42ca6a61",
+    "narHash": "sha256-OsZ/I7v3ArCrk0XOUvkiU1dFtGtE1qZTHRGjvBXIKUU=",
+    "lastModified": 1790428548,
+    "public": true
+  },
+  "nixos-stable": {
+    "type": "github",
+    "owner": "nixos",
+    "repo": "nixpkgs",
+    "rev": "b6018f87da91d19d0ab4cf979885689b469cdd41",
+    "narHash": "sha256-twXPFqFsrrY5r28Zh7Homgcp2gUMBgQ6WDS98Q/3xFI=",
+    "lastModified": 1782847189,
+    "public": true
+  },
+  "nixos-unstable": {
+    "type": "github",
+    "owner": "nixos",
+    "repo": "nixpkgs",
+    "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+    "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+    "lastModified": 1796840808,
+    "public": true
+  },
+  "nixpkgs": {
+    "type": "github",
+    "owner": "nixos",
+    "repo": "nixpkgs",
+    "rev": "5845f98838c97f955775009bea141c8e442b692c",
+    "narHash": "sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx/83xRaDsR0+qYyc=",
+    "lastModified": 1797024251,
+    "public": true
+  },
+  "rofi": {
+    "type": "github",
+    "owner": "oTheAnalyst",
+    "repo": "rofi_templates",
+    "rev": "28f671459096a4c1dd0472f235de0bb3a453fcca",
+    "narHash": "sha256-BzDZpjS2+bMBPlKcGwDDiImFcSw6xHGX/7Q9jF0F49s=",
+    "lastModified": 1794452588,
+    "archive": {
+      "hash": "sha256-DRLZOmL779vywRYGeD/pTJHmC4ZqqMwgq+os1tai6mM=",
+      "outHash": "sha256-FqZL7TWxzl4m4naCquvKJauYcOGBESjbz2JW+GJyoUg="
+    },
+    "public": true
+  }
+}
