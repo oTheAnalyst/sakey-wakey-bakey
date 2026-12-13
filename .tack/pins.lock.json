@@ -1,14 +1,16 @@
 {
   "$declared": {
     "analytics-developer-toolkit": "github:oTheAnalyst/analytics-developer-toolkit",
+    "discord-phoenix": "https://stable.dl2.discordapp.net/distro/phoenix/stable/linux/x64/2.0.101321/full.distro",
     "fuzzy-search-yazi": "github:onelocked/fuzzy-search.yazi",
     "home-manager": "github:nix-community/home-manager/master",
     "hyprland": "github:hyprwm/Hyprland",
     "nix-flatpak": "github:gmodena/nix-flatpak/?ref=latest",
-    "nixos-stable": "github:nixos/nixpkgs/nixos-25.11",
+    "nixos-stable": "github:nixos/nixpkgs/nixos-26.11",
     "nixos-unstable": "github:nixos/nixpkgs/nixos-unstable",
     "nixpkgs": "github:nixos/nixpkgs/nixpkgs-unstable",
-    "rofi": "github:oTheAnalyst/rofi_templates"
+    "rofi": "github:oTheAnalyst/rofi_templates",
+    "sunbird": "https://assets.sunbird.tools/plugins/libphoenix-linux-x86_64.so"
   },
   "analytics-developer-toolkit": {
     "type": "github",
@@ -18,6 +20,12 @@
     "narHash": "sha256-e2hnWWVigPCoxv8D47as8+pjOEnAXhNn5q3lfH/SbQs=",
     "lastModified": 1797138023,
     "public": true
+  },
+  "discord-phoenix": {
+    "type": "fixed",
+    "url": "https://stable.dl2.discordapp.net/distro/phoenix/stable/linux/x64/2.0.101321/full.distro",
+    "sha256": "sha256-UMvHljG9H0JvAbd1MzwMLVeapOVlwifYu7X+OMYShXc=",
+    "unpack": "file"
   },
   "fuzzy-search-yazi": {
     "type": "github",
@@ -41,9 +49,9 @@
     "type": "github",
     "owner": "hyprwm",
     "repo": "Hyprland",
-    "rev": "250940bc9dee84270f53a61281c26f0b3148ab39",
-    "narHash": "sha256-Y65RY0d5U+Vl/J5w/rBIPsqzv3yAkh/owesVZKcUubw=",
-    "lastModified": 1797096029,
+    "rev": "c6e16a1d7eb3ad345da02591c630d4cb34163f12",
+    "narHash": "sha256-GCBaHy9xi6OPPbevsxR2yCIg9bpYUPWXiotfpABvz90=",
+    "lastModified": 1797171578,
     "public": true
   },
   "nix-flatpak": {
@@ -59,9 +67,9 @@
     "type": "github",
     "owner": "nixos",
     "repo": "nixpkgs",
-    "rev": "b6018f87da91d19d0ab4cf979885689b469cdd41",
-    "narHash": "sha256-twXPFqFsrrY5r28Zh7Homgcp2gUMBgQ6WDS98Q/3xFI=",
-    "lastModified": 1782847189,
+    "rev": "ff8c1669a92f2e940794464130164ea73ed8c9a6",
+    "narHash": "sha256-8pBgmprtVWV3hA7J31K7NwHl9W8G9B27mjrBEAHa/yM=",
+    "lastModified": 1797089183,
     "public": true
   },
   "nixos-unstable": {
@@ -94,5 +102,11 @@
       "outHash": "sha256-FqZL7TWxzl4m4naCquvKJauYcOGBESjbz2JW+GJyoUg="
     },
     "public": true
+  },
+  "sunbird": {
+    "type": "fixed",
+    "url": "https://assets.sunbird.tools/plugins/libphoenix-linux-x86_64.so",
+    "sha256": "sha256-0NM9h9K96VBOuFgEIo6bkCXHTLNuIVsXlbWBk7rrmrg=",
+    "unpack": "file"
   }
 }
