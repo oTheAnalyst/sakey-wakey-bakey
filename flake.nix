@@ -55,6 +55,7 @@
             ./modules/nixos/enviroment.nix
             ./modules/nixos/services.nix
             ./modules/nixos/amdgpu.nix
+            ./modules/nixos/discord-phoenix.nix
           ];
         };
         evilbunny = inputs.nixos-unstable.lib.nixosSystem {
