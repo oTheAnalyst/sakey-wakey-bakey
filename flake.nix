@@ -34,6 +34,8 @@
             ./modules/nixos/services.nix
             ./modules/nixos/amdgpu.nix
             ./modules/nixos/postgres.nix
+            ./modules/nixos/discord-phoenix.nix
+            ./modules/nixos/hyprprop.nix
           ];
         };
         underblade = inputs.nixos-unstable.lib.nixosSystem {
@@ -55,6 +57,8 @@
             ./modules/nixos/enviroment.nix
             ./modules/nixos/services.nix
             ./modules/nixos/amdgpu.nix
+            ./modules/nixos/discord-phoenix.nix
+            ./modules/nixos/hyprprop.nix
           ];
         };
         evilbunny = inputs.nixos-unstable.lib.nixosSystem {

@@ -424,9 +424,8 @@
                 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
                 hl.bind("F1", hl.dsp.pass({ window = "class:^(TeamSpeak 3)$" }))
                 hl.bind("F4", hl.dsp.pass({ window = "class:^(vesktop)$" }))
-                hl.bind("F4", hl.dsp.pass({ window = "class:^(equibop)$" }))
-                hl.bind("CTRL + SHIFT + M", hl.dsp.pass({ window = "class:^(equibop)$" }))
-                hl.bind("CTRL + SHIFT + M", hl.dsp.pass({ window = "class:^(vesktop)$" }))
+                hl.bind("F4", hl.dsp.pass({ window = "class:^(com.discord.libdiscord)$" }))
+                hl.bind("CTRL + SHIFT + M", hl.dsp.pass({ window = "class:^(com.discord.libdiscord)$" }))
                 hl.bind("XF86AudioMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"))
                 hl.bind("XF86audioraisevolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+"))
                 hl.bind("xf86audiolowervolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"))
@@ -665,9 +664,9 @@
                   })
 
                   hl.window_rule({
-                    name = "vesktop",
+                    name = "discord-phoenix",
                       workspace = "2" ,
-                    match = { class = "^vesktop" },
+                    match = { class = "^discord-phoenix" },
                     })
 
                   hl.window_rule({

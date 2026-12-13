@@ -114,8 +114,6 @@
     shadps4-qtlauncher # emulator for gay station 4
     chromium # Web browser
     zathura # Lightweight PDF viewer
-    vesktop # Custom Discord client
-    equibop # another performat discord client
     signal-desktop # Encrypted messaging app
     tor-browser # Privacy-focused browser
     mangohud # Vulkan/OpenGL overlay for FPS
