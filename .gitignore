@@ -2,3 +2,4 @@ result
 secrets.nix
 bash_history
 .bash_history
+/hosts/vps.nix

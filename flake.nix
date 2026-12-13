@@ -36,6 +36,23 @@
             ./modules/nixos/postgres.nix
           ];
         };
+        vps = inputs.nixos-unstable.lib.nixosSystem {
+          specialArgs = {
+            inherit
+              username
+              ;
+          };
+          system = "x86_64-linux";
+          modules = [
+            ./hosts/vps.nix
+            ./modules/nixos/vps/disk.nix
+            ./modules/nixos/vps/fail2ban.nix
+            ./modules/nixos/vps/hardware.nix
+            ./modules/nixos/vps/vps-env.nix
+            ./modules/nixos/vps/attic.nix
+            ./modules/nixos/vps/hardware.nix
+          ];
+        };
         underblade = inputs.nixos-unstable.lib.nixosSystem {
           specialArgs = {
             inherit

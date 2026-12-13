@@ -3,6 +3,9 @@
   inputs,
   ...
 }:
+let
+  duckdb = pkgs.callPackage ./duckdb.nix { };
+in
 {
   environment.systemPackages = with pkgs; [
     ############
@@ -111,6 +114,7 @@
     ############
     # apps
     ############
+    duckdb
     shadps4-qtlauncher # emulator for gay station 4
     chromium # Web browser
     zathura # Lightweight PDF viewer
