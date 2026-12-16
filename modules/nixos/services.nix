@@ -9,6 +9,7 @@
   networking.firewall.allowedTCPPorts = [ 65010 ];
   services = {
     qbittorrent.enable = true;
+    gnome.gnome-keyring.enable = true;
     flatpak = {
       enable = true;
       update.auto = {
