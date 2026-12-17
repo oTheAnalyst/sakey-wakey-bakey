@@ -6,19 +6,31 @@
   sub,
   username,
   ...
-}: {
-  imports = [(modulesPath + "/installer/scan/not-detected.nix")];
+}:
+{
+  imports = [ (modulesPath + "/installer/scan/not-detected.nix") ];
 
   users.users.${sub} = {
     isNormalUser = true;
     description = sub;
-    extraGroups = ["networkmanager" "i2c" "wheel"];
+    extraGroups = [
+      "networkmanager"
+      "i2c"
+      "wheel"
+    ];
   };
 
   users.users.${username} = {
+    openssh.authorizedKeys.keys = [
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEipW5hCYEtbEbDlVziWpkRwb09JvtzkB6gnjOB2FYzL"
+    ];
     isNormalUser = true;
     description = username;
-    extraGroups = ["networkmanager" "i2c" "wheel"];
+    extraGroups = [
+      "networkmanager"
+      "i2c"
+      "wheel"
+    ];
   };
 
   networking = {
@@ -33,10 +45,13 @@
 
   ### virtualisation setup
   virtualisation.libvirtd = {
-    qemu.vhostUserPackages = with pkgs; [virtiofsd];
+    qemu.vhostUserPackages = with pkgs; [ virtiofsd ];
   };
 
   services = {
+    openssh = {
+      enable = true;
+    };
     qemuGuest.enable = true;
     spice-vdagentd.enable = true;
     desktopManager.plasma6.enable = true;
@@ -80,11 +95,16 @@
   boot = {
     loader.systemd-boot.enable = true;
     loader.efi.canTouchEfiVariables = true;
-    initrd.availableKernelModules = ["nvme" "xhci_pci" "ahci" "usbhid"];
-    initrd.kernelModules = [];
-    kernelModules = ["kvm-amd"];
+    initrd.availableKernelModules = [
+      "nvme"
+      "xhci_pci"
+      "ahci"
+      "usbhid"
+    ];
+    initrd.kernelModules = [ ];
+    kernelModules = [ "kvm-amd" ];
     kernelPackages = pkgs.linuxPackages_zen;
-    extraModulePackages = [];
+    extraModulePackages = [ ];
   };
 
   fileSystems = {
@@ -95,10 +115,13 @@
     "/boot" = {
       device = "/dev/disk/by-uuid/AA84-F650";
       fsType = "vfat";
-      options = ["fmask=0022" "dmask=0022"];
+      options = [
+        "fmask=0022"
+        "dmask=0022"
+      ];
     };
   };
-  swapDevices = [];
+  swapDevices = [ ];
 
   hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
 }

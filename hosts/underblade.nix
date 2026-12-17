@@ -28,6 +28,9 @@
   };
 
   users.users.${username} = {
+    openssh.authorizedKeys.keys = [
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEZs1qZJHEr/nsKSXCNlaLebOJGyzJNKldvvN6x1kWJ4"
+    ];
     isNormalUser = true;
     description = username;
     extraGroups = [
@@ -48,6 +51,9 @@
   # Use your username instead of `myuser`
 
   services = {
+    openssh = {
+      enable = true;
+    };
     pulseaudio.enable = false;
     desktopManager.plasma6.enable = true;
     displayManager = {

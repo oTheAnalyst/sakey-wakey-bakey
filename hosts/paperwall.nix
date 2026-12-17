@@ -23,6 +23,10 @@
   #
 
   users.users.${user3} = {
+        openssh.authorizedKeys.keys = [
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEipW5hCYEtbEbDlVziWpkRwb09JvtzkB6gnjOB2FYzL"
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEZs1qZJHEr/nsKSXCNlaLebOJGyzJNKldvvN6x1kWJ4"
+    ];
     isNormalUser = true;
     description = user3;
     extraGroups = [
@@ -40,6 +44,9 @@
   virtualisation.libvirtd.enable = true;
   services.displayManager.cosmic-greeter.enable = true;
   services = {
+    openssh = {
+      enable = true;
+    };
     pulseaudio.enable = false;
     desktopManager.plasma6.enable = true;
     pipewire = {
