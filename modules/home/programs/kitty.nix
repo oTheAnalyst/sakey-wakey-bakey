@@ -16,6 +16,8 @@
            confirm_os_window_close  0
            background_opacity  0.95
            hide_window_decorations  yes
+           enable_audio_bell no
+
 
            #: The basic colors
 
