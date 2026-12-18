@@ -236,12 +236,6 @@
       interactiveShellInit = ''
         set fish_greeting
       '';
-      plugins = [
-        {
-          name = "grc";
-          src = pkgs.fishPlugins.grc.src;
-        }
-      ];
       shellAliases = {
         PATH = "$PATH :/home/pretender/.cargo/bin/";
         vflake = "nix run --no-write-lock-file github:oTheAnalyst/neovim-flake";

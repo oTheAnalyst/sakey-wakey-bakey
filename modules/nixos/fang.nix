@@ -5,5 +5,6 @@
     ############
     microsoft-edge
     spotify
+    libreoffice
   ];
 }

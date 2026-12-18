@@ -7,7 +7,11 @@
 }:
 {
   networking.firewall.allowedTCPPorts = [ 65010 ];
+
+  nix.settings.trusted-users = [ user3 username "@wheel" ];
+
   services = {
+    syncthing.enable = true;
     qbittorrent.enable = true;
     gnome.gnome-keyring.enable = true;
     flatpak = {
@@ -123,7 +127,7 @@
   "
       ];
     };
-    openvpn3.enable = false;
+    openvpn3.enable = true;
     virt-manager.enable = true;
     waybar.enable = false;
     starship = {
@@ -140,6 +144,7 @@
     };
     steam = {
       enable = true;
+      extraPackages = [ pkgs.mangohud ];
       gamescopeSession.enable = true;
     };
     gamemode.enable = true;

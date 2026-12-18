@@ -3,10 +3,12 @@
   description = "Minimal nixos configuration for data analysis and database work.";
 
   outputs =
-     { self, ... }@args:
-    let inputs = (import ./.tack) { overrides = args.tackOverrides or { }; };
+    { self, ... }@args:
+    let
+      inputs = (import ./.tack) { overrides = args.tackOverrides or { }; };
       inherit (inputs)
-      nix-flatpak;
+        nix-flatpak
+        ;
 
       username = "pretender";
       sub = "atlas";
