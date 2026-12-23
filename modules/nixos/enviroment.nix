@@ -17,6 +17,7 @@
     nix-tree # app for trouble shooting dependency issue
     nix-init # Generate Nix packages from URLs
     tack # proper nix pins
+    rom
 
     ############
     # dependency for NH
